@@ -63,3 +63,4 @@ This is a list of unofficial subcommands.
 ## Tools
 
 * [obsidian-zola](https://github.com/ppeetteerrs/obsidian-zola): A no-brainer solution to turning your Obsidian PKM into a Zola site.
+* [zola-plandalf](https://github.com/plandalf/zola-plandalf): Tera components for a Buy button, an inline checkout and a countdown timer. Needs Zola 0.23 or later and a Plandalf account.
